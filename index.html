@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Quiz App</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Start Screen -->
+      <div class="card start-screen active" id="startScreen">
+        <h1>🚀 DSA Quiz Challenge</h1>
+        <p>Test your Data Structures & Algorithms knowledge.</p>
+
+        <div class="quiz-info">
+          <div>📚 10 Questions</div>
+          <div>⏳ 15 Seconds Each</div>
+          <div>🔀 Questions Shuffled</div>
+        </div>
+
+        <button id="startBtn">Start Quiz</button>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div class="card quiz-screen" id="quizScreen">
+        <div class="top-bar">
+          <div class="question-count" id="questionCount">Question 1 / 10</div>
+
+          <div class="timer" id="timer">15</div>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress" id="progress"></div>
+        </div>
+
+        <h2 class="question" id="question">Question text</h2>
+
+        <div class="options" id="options"></div>
+
+        <button id="nextBtn">Next Question</button>
+      </div>
+
+      <!-- Result Screen -->
+      <div class="card result-screen" id="resultScreen">
+        <h1>🎉 Quiz Completed</h1>
+
+        <div class="score-circle"><span id="finalScore">0</span>/10</div>
+
+        <p id="scoreText"></p>
+
+        <button id="restartBtn">Play Again</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
